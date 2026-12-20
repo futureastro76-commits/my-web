@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student registration information for Ifunda Technical Secondary School.">
+  <title>Student Registration | Ifunda Technical Secondary School</title>
+  <link rel="icon" href="https://www.school.co.tz/uploads/s0108/school_logo.PNG" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="registration-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Ifunda Technical Secondary School home">
+        <img src="https://www.school.co.tz/uploads/s0108/school_logo.PNG" alt="Ifunda Technical Secondary School logo">
+        <span><strong>IFUNDA TECHNICAL</strong><small>SECONDARY SCHOOL · S0108</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="academics.html">Academics</a><a href="departments.html">Departments</a><a href="vision-mission.html">Vision &amp; Mission</a><a href="gallery.html">Gallery</a><a href="location.html">Location</a><a class="nav-register" href="registration.html">Register</a><a class="nav-contact" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">ADMISSIONS</p>
+        <h1>Student registration</h1>
+        <p>Complete the enquiry form below to prepare a student registration request.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container registration-layout">
+        <aside class="registration-info">
+          <p class="eyebrow">BEFORE YOU APPLY</p>
+          <h2>Registration information</h2>
+          <p>Please provide accurate details and include all information requested by the admissions office.</p>
+          <div class="registration-step"><strong>1</strong><div><h3>Student details</h3><p>Enter the applicant's personal and academic information.</p></div></div>
+          <div class="registration-step"><strong>2</strong><div><h3>Guardian details</h3><p>Add the contact information of a parent or guardian.</p></div></div>
+          <div class="registration-step"><strong>3</strong><div><h3>Submit enquiry</h3><p>The form confirms in this browser only until an admissions system is connected.</p></div></div>
+          <p class="notice">Required documents may include birth certificate, academic reports, transfer letter and passport-size photographs. Confirm document requirements with the school.</p>
+        </aside>
+
+        <form class="registration-form" id="registration-form">
+          <h3>Applicant details</h3>
+          <p class="form-note">Fields marked * are required.</p>
+
+          <div class="form-grid">
+            <div class="form-field form-field-full">
+              <label for="full-name">Full name *</label>
+              <input id="full-name" name="fullName" type="text" autocomplete="name" placeholder="Enter the student's full name" required>
+            </div>
+            <div class="form-field">
+              <label for="dob">Date of birth *</label>
+              <input id="dob" name="dateOfBirth" type="date" max="" required>
+            </div>
+            <div class="form-field">
+              <label for="gender">Sex *</label>
+              <select id="gender" name="gender" required>
+                <option value="">Select sex</option>
+                <option value="female">Female</option>
+                <option value="male">Male</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="level">Level applying for *</label>
+              <select id="level" name="level" required>
+                <option value="">Select level</option>
+                <option value="o-level">O-Level / Ordinary Level</option>
+                <option value="a-level">A-Level / Advanced Level</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="entry-year">Entry year *</label>
+              <input id="entry-year" name="entryYear" type="number" min="" max="" required>
+            </div>
+            <div class="form-field form-field-full" id="combination-field">
+              <label for="combination">Preferred A-Level combination</label>
+              <select id="combination" name="combination" required>
+                <option value="">Select a combination</option>
+                <option value="pcm">PCM - Physics, Chemistry, Mathematics</option>
+                <option value="pcb">PCB - Physics, Chemistry, Biology</option>
+                <option value="pgm">PGM - Physics, Geography, Mathematics</option>
+                <option value="cbg">CBG - Chemistry, Biology, Geography</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="previous-school">Previous school</label>
+              <input id="previous-school" name="previousSchool" type="text" placeholder="Name of previous school">
+            </div>
+            <div class="form-field">
+              <label for="student-index">NECTA index / candidate number</label>
+              <input id="student-index" name="studentIndex" type="text" placeholder="If available">
+            </div>
+          </div>
+
+          <h3 class="form-section-title">Guardian information</h3>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="guardian-name">Parent / guardian name *</label>
+              <input id="guardian-name" name="guardianName" type="text" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="guardian-phone">Phone number *</label>
+              <input id="guardian-phone" name="guardianPhone" type="tel" autocomplete="tel" placeholder="+255..." required>
+            </div>
+            <div class="form-field">
+              <label for="guardian-email">Email address</label>
+              <input id="guardian-email" name="guardianEmail" type="email" autocomplete="email" placeholder="name@example.com">
+            </div>
+            <div class="form-field">
+              <label for="relationship">Relationship *</label>
+              <select id="relationship" name="relationship" required>
+                <option value="">Select relationship</option>
+                <option value="parent">Parent</option>
+                <option value="guardian">Guardian</option>
+                <option value="sponsor">Sponsor</option>
+              </select>
+            </div>
+            <div class="form-field form-field-full">
+              <label for="address">Postal / residential address *</label>
+              <textarea id="address" name="address" rows="3" autocomplete="street-address" required></textarea>
+            </div>
+            <div class="form-field form-field-full">
+              <label for="notes">Additional information</label>
+              <textarea id="notes" name="notes" rows="4" placeholder="Medical needs, special requests or other relevant information"></textarea>
+            </div>
+          </div>
+
+          <label class="consent">
+            <input type="checkbox" name="consent" required>
+            <span>I confirm that the information provided is accurate and I consent to it being used for admission enquiries.</span>
+          </label>
+          <button class="btn btn-dark" type="submit">Submit registration enquiry</button>
+          <p class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="brand footer-brand"><img src="https://www.school.co.tz/uploads/s0108/school_logo.PNG" alt="Ifunda Technical Secondary School"><span><strong>IFUNDA TECHNICAL</strong><small>SECONDARY SCHOOL · S0108</small></span></div>
+      <p>Skill and Efficiency</p>
+      <p class="copyright">© <span class="year"></span> Ifunda Technical Secondary School. Website project demonstration.</p>
+    </div>
+  </footer>
+</body>
+</html>
